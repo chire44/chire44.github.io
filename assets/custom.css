@@ -1,0 +1,43 @@
+/* Mohammed Shire Jama — dibad.eu
+   Accent: deep sea blue (#0E4D64), the colour of the Gulf of Aden coast where most of his work sits; 9:1 contrast on white.
+   Structure: no featured chart, so the first screen is a two-column briefing: profile on the left,
+   numbered advisory areas on the right. Track record years set in the accent, like a ledger margin. */
+
+/* First screen: profile | numbered areas */
+@media (min-width: 961px) {
+  .lead.single > div {
+    max-width: none;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    column-gap: 56px;
+    align-items: start;
+  }
+  .lead.single .who, .lead.single .summary, .lead.single .top-reach { grid-column: 1; }
+  .lead.single .areas { grid-column: 2; grid-row: 1 / span 3; margin-bottom: 0; }
+  .lead.single .formats { grid-column: 2; grid-row: 4; }
+}
+.lead .areas { counter-reset: area; border-top: 2px solid var(--accent); }
+.lead .areas li { counter-increment: area; grid-template-columns: 2.1em 1fr; gap: 10px; padding: 9px 0; }
+.lead .areas li::before {
+  content: counter(area, decimal-leading-zero);
+  font-family: var(--cond); font-weight: 600; font-size: 1.05rem; line-height: 1.25; color: var(--accent);
+  grid-row: 1 / span 2;
+}
+.lead .areas li b { grid-column: 2; }
+.lead .areas li span { grid-column: 2; }
+.lead .summary { font-size: 1.04rem; }
+.role { max-width: 40ch; }
+
+/* Track record: years in the accent, a ledger rule on the left */
+table.record { border-left: 3px solid var(--accent); }
+table.record td:first-child { color: var(--accent); font-family: var(--cond); font-weight: 600; }
+
+/* Works without thumbnails: text-only cards with an accent rule */
+.work:has(> span.work-map) { grid-template-columns: minmax(0, 1fr); border-left: 3px solid var(--accent); padding-left: 22px; }
+.work > span.work-map { display: none; }
+.work + .work { margin-top: 26px; padding-top: 26px; }
+.work:has(> span.work-map) + .work { border-top: 0; }
+@media (max-width: 680px) {
+  table.record th, table.record td { overflow-wrap: break-word; hyphens: auto; }
+  table.record td:first-child { width: 24%; }
+}
