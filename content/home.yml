@@ -48,7 +48,8 @@ en:
       focus: >-
         USD 10.5 million contract: 8 MWp solar PV plant, 20 MWh battery storage
         and 5 km of 33 kV lines for Awdal Electric Company, Borama
-    - role: National Consultant, fiscal policy and gender
+    - years: "2026"
+      role: National Consultant, fiscal policy and gender
       organization: EQUANOMICS programme (development partner, UNDP-coordinated)
       focus: >-
         Fiscal policy and gender equity: gender incidence of taxation and public
@@ -77,7 +78,8 @@ en:
         Proposal for 5 MW of solar and 2 MW of battery storage; institutional
         readiness assessment; environmental and social screening (AfDB ISS,
         World Bank ESF)
-    - role: Trainer and Disaster Risk Management Manual Expert
+    - years: "2025"
+      role: Trainer and Disaster Risk Management Manual Expert
       organization: VNG International, for ALGAPL and Puntland local governments
       focus: >-
         Disaster risk management manual for Puntland local governments, with the
